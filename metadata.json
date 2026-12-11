@@ -1,0 +1,6 @@
+{
+  "name": "Policy & Contract Q&A",
+  "description": "Grounded policy and contract PDF Q&A with page-scoped token chunking, semantic retrieval, strict refusal, and verbatim source citations.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
